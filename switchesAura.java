@@ -28,7 +28,6 @@ public class switchesAura {
                 ergebnis = nummer1 + nummer2;
             }
 
-
             case 2 -> {
                 System.out.print("Gib die Nummer 1: ");
                 nummer1 = scanner.nextDouble();
@@ -46,7 +45,6 @@ public class switchesAura {
 
                 ergebnis = nummer1*nummer2;
             }
-
 
             case 4 -> {
                 System.out.print("Gib die Nummer 1: ");
@@ -66,9 +64,6 @@ public class switchesAura {
                 System.out.println("Verarsch dich jetzt selbst und starte das Programm neu, ich mache jedenfalls kein WhileLoop");
                 return;
             }
-
-
-
 
         }
         scanner.close();
